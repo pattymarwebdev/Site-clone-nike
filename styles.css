@@ -192,3 +192,15 @@ body{height:100dvh!important;overflow:hidden!important;padding:18px 28px!importa
  .botoes{width:38px!important;height:38px!important}
  body::after{font-size:110px!important}
 }
+
+/* Quadro enquadrado */
+@media(max-width:900px){
+ body{display:flex!important;flex-direction:column!important;justify-content:center!important}
+ .caixa-principal{width:min(100%,720px)!important;aspect-ratio:4/3!important;height:auto!important;max-height:72dvh!important;margin:auto!important}
+ .caixa-texto{width:44%!important;max-width:44%!important}
+ .caixa-imagem{width:56%!important}
+ .imagem-tenis{width:min(52vw,380px)!important}
+ body::before{left:-55%!important;top:20%!important;height:80%!important}
+ body::after{font-size:92px!important;top:58%!important}
+ .caixa-botoes{gap:14px!important}
+}
