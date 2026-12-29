@@ -206,3 +206,12 @@ body{height:100dvh!important;overflow:hidden!important;padding:18px 28px!importa
 }
 
 .preto{background:#202020;border:2px solid #fff}.vermelho{background:#e63946}
+
+/* Formato quadradinho igual imagem do projeto */
+body{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important}
+.logo{align-self:flex-start!important;margin-left:max(0px,calc((100vw - 980px)/2))!important}
+.caixa-principal{width:min(980px,96vw)!important;aspect-ratio:16/9!important;height:auto!important;max-height:78dvh!important;margin:auto!important}
+.caixa-texto{width:42%!important;max-width:42%!important}
+.caixa-imagem{width:58%!important;display:flex!important;justify-content:center!important}
+.imagem-tenis{width:min(52vw,620px)!important}
+@media(max-width:900px){.caixa-principal{aspect-ratio:4/3!important;max-height:76dvh!important}.imagem-tenis{width:min(54vw,420px)!important}h1{font-size:clamp(28px,7vw,48px)!important}}
