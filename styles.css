@@ -173,3 +173,5 @@ input,button,select,textarea{max-width:100%}
  .calculator{margin:0 auto!important}
  .footer{margin-left:0!important;text-align:center!important}
 }
+
+@media(max-width:768px){body{height:auto!important;min-height:100vh;padding:24px!important;overflow-x:hidden!important}body::before{left:-70%!important;width:90%!important}body::after{font-size:120px!important}.caixa-principal{flex-direction:column!important;height:auto!important;gap:24px;text-align:left;align-items:flex-start!important}.caixa-texto{max-width:100%!important}.imagem-tenis{width:min(92vw,420px)!important;transform:rotate(-12deg)!important}.caixa-imagem{width:100%;display:flex;justify-content:center}h1{font-size:52px!important}}
