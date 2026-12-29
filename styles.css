@@ -204,3 +204,5 @@ body{height:100dvh!important;overflow:hidden!important;padding:18px 28px!importa
  body::after{font-size:92px!important;top:58%!important}
  .caixa-botoes{gap:14px!important}
 }
+
+.preto{background:#202020;border:2px solid #fff}.vermelho{background:#e63946}
